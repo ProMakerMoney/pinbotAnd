@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Кнопка с фиолетовым фоном и белым текстом -->
+    <style name="PurpleButton" parent="Widget.Material3.Button">
+        <!-- Скругляем углы через подпись shapeAppearance -->
+        <item name="shapeAppearance">@style/Rounded24</item>
+
+        <!-- Цвет фона и текста берём из палитры темы -->
+        <item name="android:backgroundTint">@color/colorPrimary</item>
+        <item name="android:textColor">@color/colorOnPrimary</item>
+    </style>
+
+    <!-- Отдельный стиль, который задаёт радиус 24dp -->
+    <style name="Rounded24">
+        <item name="cornerSize">24dp</item>
+    </style>
+
+</resources>

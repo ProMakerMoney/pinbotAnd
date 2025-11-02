@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.button.MaterialButton
+        style="@style/PurpleButton"
+        android:id="@+id/buttonBot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Бот"
+        android:layout_marginBottom="32dp"
+        app:iconPadding="0dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        style="@style/PurpleButton"
+        android:id="@+id/buttonCalculator"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Калькулятор"
+        app:iconPadding="0dp"/>
+</LinearLayout>
+
+

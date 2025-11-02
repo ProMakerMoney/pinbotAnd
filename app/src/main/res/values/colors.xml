@@ -1,0 +1,6 @@
+<resources>
+    <color name="colorPrimary">#845EC2</color>
+    <color name="colorPrimaryContainer">#6A46A6</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="surface_light">#FAF6FF</color>
+</resources>
